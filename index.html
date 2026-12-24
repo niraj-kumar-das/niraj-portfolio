@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The professional portfolio of Niraj Kumar Das, B.Com graduate.">
+  <meta name="theme-color" content="#101b33">
+  <title>Niraj Kumar Das | Professional Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17243b;--muted:#64748b;--blue:#3568e8;--blue2:#eaf0ff;--bg:#f7f9fc;--white:#fff;--line:#e6ebf2;--navy:#101b33}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,91%);margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .logo{font:800 16px Manrope,sans-serif;letter-spacing:.2px;color:var(--navy)}
+    .navlinks{display:flex;align-items:center;gap:24px;font-size:13px;font-weight:700;color:#526078}
+    .navlinks a:hover{color:var(--blue)}.navlinks .nav-cta{background:var(--navy);color:#fff;padding:10px 15px;border-radius:8px}
+    .hero{background:radial-gradient(circle at 80% 20%,#dce7ff 0,transparent 28%),linear-gradient(130deg,#f0f4ff,#fff 70%);padding:88px 0 82px}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .75fr;gap:70px;align-items:center}
+    .kicker{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}
+    .dot{height:8px;width:8px;border-radius:50%;background:#27ae79}
+    h1,h2,h3{font-family:Manrope,Arial,sans-serif}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-2.4px;margin:19px 0 18px;color:var(--navy)}
+    h1 span{color:var(--blue)}.hero-copy{font-size:18px;line-height:1.8;color:#526078;max-width:650px;margin:0 0 27px}
+    .button-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:700;font-size:14px;transition:.2s}
+    .btn.primary{background:var(--blue);color:white;box-shadow:0 8px 18px #3568e82b}.btn.secondary{border:1px solid #cbd5e1;background:#fff;color:var(--navy)}
+    .btn:hover{transform:translateY(-2px)}
+    .photo-wrap{justify-self:center;position:relative;width:min(320px,100%)}
+    .photo-wrap:before{content:"";position:absolute;inset:18px -17px -17px 18px;border:2px solid #a9bfff;border-radius:26px}
+    .photo{display:block;position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 23%;border-radius:24px;border:8px solid white;box-shadow:0 22px 55px #14264a26;background:#d8dce4}
+    .photo-tag{position:absolute;bottom:20px;left:-25px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 15px;box-shadow:0 10px 25px #14264a16;font-size:12px;font-weight:700}
+    section{padding:76px 0}.section-head{margin-bottom:30px}.eyebrow{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--blue);font-weight:800}
+    h2{font-size:32px;line-height:1.2;letter-spacing:-.8px;color:var(--navy);margin:8px 0}
+    .sub{color:var(--muted);margin:0;max-width:650px}
+    .about-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .panel,.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:0 6px 22px #14264a07}
+    .panel p{color:#56647a;margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .fact{padding:15px;background:#f7f9fd;border-radius:11px}.fact strong{display:block;color:var(--navy);font-size:14px}.fact span{color:var(--muted);font-size:12px}
+    .soft{background:#f0f4fa}
+    .education-list{display:grid;gap:14px}.edu{display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center}
+    .edu h3,.card h3{font-size:16px;margin:0 0 4px;color:var(--navy)}.edu p{margin:0;color:var(--muted);font-size:14px}.year{white-space:nowrap;color:var(--blue);font-weight:800;font-size:13px}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px}
+    .skill-card .symbol{width:35px;height:35px;display:grid;place-items:center;background:var(--blue2);color:var(--blue);border-radius:10px;font-weight:800;margin-bottom:13px}
+    .skill-card h3{font-size:15px;margin:0 0 5px}.skill-card p{font-size:13px;color:var(--muted);margin:0}
+    .cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .cert{padding:20px 22px;background:#fff;border:1px solid var(--line);border-radius:13px}
+    .cert h3{font-size:15px;margin:0 0 5px}.cert p{font-size:13px;color:var(--muted);margin:0}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .list{margin:12px 0 0;padding-left:20px;color:#58667b}.list li{padding:3px 0}
+    .language-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.language{background:var(--blue2);color:#2e55b6;border-radius:30px;padding:7px 13px;font-weight:700;font-size:13px}
+    .contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .sub{color:#c3cde0}
+    .contact-box{margin-top:28px;background:#1a2946;border:1px solid #34415a;border-radius:17px;padding:26px;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}
+    .contact-box p{margin:4px 0;color:#d7deeb;font-size:14px}.contact-box a{color:#a9c0ff;font-weight:700}
+    footer{background:#0b1427;color:#aebbd0;padding:23px 0;font-size:12px}
+    .footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:38px;text-align:center}.hero-copy{margin-left:auto;margin-right:auto}.button-row{justify-content:center}.photo-wrap{width:245px;grid-row:1}.photo-tag{left:-12px}.about-layout,.two-col{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.navlinks a:not(.nav-cta){display:none}}
+    @media(max-width:520px){section{padding:58px 0}.hero{padding:55px 0}.skill-grid,.cert-grid,.facts{grid-template-columns:1fr}.edu{grid-template-columns:1fr;gap:4px}.year{white-space:normal}.photo-wrap{width:215px}h2{font-size:27px}}
+  </style>
+</head>
+<body>
+<header class="topbar"><div class="container"><nav>
+  <a class="logo" href="#home">NIRAJ KUMAR DAS</a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a class="nav-cta" href="#contact">Contact</a>
+  </div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div>
+    <div class="kicker"><span class="dot"></span> B.Com Graduate · Fresher</div>
+    <h1>Building my<br>career in <span>business.</span></h1>
+    <p class="hero-copy">Hello, I’m Niraj Kumar Das. I’m a Commerce graduate with an interest in accounting, finance, banking and business management. I’m eager to learn, gain practical experience and contribute to a professional team.</p>
+    <div class="button-row"><a class="btn primary" href="#contact">Contact Me</a><a class="btn secondary" href="#about">Explore Portfolio</a></div>
+  </div>
+  <div class="photo-wrap"><img class="photo" src="assets/profile.png" alt="Portrait of Niraj Kumar Das"><div class="photo-tag">Commerce Graduate · Guwahati</div></div>
+</div></section>
+
+<section id="about"><div class="container">
+  <div class="section-head"><div class="eyebrow">Introduction</div><h2>About Me</h2><p class="sub">A brief overview of my education, interests and professional goals.</p></div>
+  <div class="about-layout">
+    <div class="panel"><p>I completed my Bachelor of Commerce from Arya Vidyapeeth College (Autonomous), Guwahati. My academic background and training have given me basic knowledge of accounting, finance, banking, business management and computer applications. I am a fresher who values responsibility, continuous learning, teamwork and a positive approach to work.</p></div>
+    <div class="facts">
+      <div class="fact"><strong>B.Com Graduate</strong><span>Academic qualification</span></div>
+      <div class="fact"><strong>Guwahati, Assam</strong><span>Location</span></div>
+      <div class="fact"><strong>Accounting & Finance</strong><span>Areas of interest</span></div>
+      <div class="fact"><strong>Fresher</strong><span>Career stage</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="soft" id="education"><div class="container">
+  <div class="section-head"><div class="eyebrow">Academic Background</div><h2>Education</h2><p class="sub">My academic qualifications.</p></div>
+  <div class="education-list">
+    <article class="card edu"><div><h3>Bachelor of Commerce (B.Com)</h3><p>Arya Vidyapeeth College (Autonomous), Guwahati</p></div><div class="year">July 2026 · CGPA 7.03</div></article>
+    <article class="card edu"><div><h3>Higher Secondary (Class XII)</h3><p>Gyan Educational Institution, Guwahati</p></div><div class="year">August 2023 · 69%</div></article>
+    <article class="card edu"><div><h3>High School (Class X)</h3><p>Gyan Educational Institution, Guwahati</p></div><div class="year">May 2021 · 82%</div></article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="container">
+  <div class="section-head"><div class="eyebrow">Capabilities</div><h2>Skills & Knowledge</h2><p class="sub">Skills and foundational knowledge listed in my resume.</p></div>
+  <div class="skill-grid">
+    <article class="skill-card"><div class="symbol">01</div><h3>Accounting & Finance</h3><p>Basic accounting and financial knowledge.</p></article>
+    <article class="skill-card"><div class="symbol">02</div><h3>Banking & Business</h3><p>Interest and foundational knowledge in banking and business management.</p></article>
+    <article class="skill-card"><div class="symbol">03</div><h3>Tally & GST</h3><p>Basic Tally and GST knowledge, including account maintenance training.</p></article>
+    <article class="skill-card"><div class="symbol">04</div><h3>MS Office</h3><p>MS Excel, MS Word and PowerPoint.</p></article>
+    <article class="skill-card"><div class="symbol">05</div><h3>Communication</h3><p>Communication skills and customer service.</p></article>
+    <article class="skill-card"><div class="symbol">06</div><h3>Work Skills</h3><p>Teamwork, coordination, time management and adaptability.</p></article>
+  </div>
+</div></section>
+
+<section class="soft" id="certificates"><div class="container">
+  <div class="section-head"><div class="eyebrow">Learning & Recognition</div><h2>Certificates & Achievements</h2><p class="sub">Training programmes, internship experience and other achievements.</p></div>
+  <div class="cert-grid">
+    <article class="cert"><h3>Computer Training</h3><p>Completed a 7-month computer course covering DCA, DTP, Tally, Banking and GST.</p></article>
+    <article class="cert"><h3>Financial Literacy Certificate</h3><p>Participated in the Financial Literacy training programme organised by Arya Vidyapeeth College.</p></article>
+    <article class="cert"><h3>Internship – Chokhani Bothra & Co.</h3><p>Completed a 60-hour internship in the Finance & Accounts Department, working on maintenance of accounts in Tally.</p></article>
+    <article class="cert"><h3>Art & Painting</h3><p>Completed the Fifth Year Painting examination from Bangiya Sangeet Parishad.</p></article>
+    <article class="cert"><h3>Art Competition Recognition</h3><p>Received recognition for participation in “Colour Your Dreams”, organised by IndusInd Bank.</p></article>
+    <article class="cert"><h3>Academic Achievement</h3><p>Received a Certificate of Proficiency from Gyan Educational Institution.</p></article>
+    <article class="cert"><h3>Scholarship Achievement</h3><p>Received the Lil' Star Scholarship award.</p></article>
+    <article class="cert"><h3>Environmental Achievement</h3><p>Participated in the Tide Turners Plastic Challenge (Entry Level), supported by UNEP and WWF partners.</p></article>
+    <article class="cert"><h3>Drawing Competition</h3><p>Participated in a drawing competition organised by SBI Life Insurance.</p></article>
+  </div>
+</div></section>
+
+<section id="more"><div class="container">
+  <div class="section-head"><div class="eyebrow">Personal Profile</div><h2>Strengths & Languages</h2></div>
+  <div class="two-col">
+    <div class="panel"><h3>Personal Strengths</h3><ul class="list"><li>Hardworking and disciplined</li><li>Honest and responsible</li><li>Positive attitude and eager to learn</li><li>Adaptable to new environments</li><li>Cooperative and supportive</li><li>Dedicated to assigned responsibilities</li></ul></div>
+    <div class="panel"><h3>Languages</h3><p class="sub">As listed in my resume:</p><div class="language-list"><span class="language">English</span><span class="language">Hindi</span><span class="language">Assamese</span><span class="language">Bengali</span></div><p style="font-size:13px;color:#64748b;margin:17px 0 0">Speaking, reading and writing are indicated for all four languages.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="container">
+  <div class="eyebrow" style="color:#a9c0ff">Get in touch</div><h2>Let’s connect.</h2><p class="sub">I’m interested in suitable entry-level opportunities where I can learn, contribute and grow.</p>
+  <div class="contact-box"><div><strong>Niraj Kumar Das</strong><p>Guwahati, Assam, India</p><p><a href="mailto:nirajdaass2004@gmail.com">nirajdaass2004@gmail.com</a></p></div><div><a class="btn" style="background:#fff;color:#14213a" href="https://www.linkedin.com/in/niraj-kumar-das-7473502b6" target="_blank" rel="noopener">View LinkedIn Profile ↗</a></div></div>
+</div></section>
+</main>
+<footer><div class="container footer-row"><span>© 2026 Niraj Kumar Das. All rights reserved.</span><span>Personal Portfolio</span></div></footer>
+</body></html>
